@@ -1,7 +1,7 @@
 # Seven-Stage Serverless Security Framework for CI/CD Pipelines — Research Artifacts
 
 **Research article:** *A Seven-Stage Serverless Security Framework for CI/CD Pipelines: Multi-Level Evaluation and Cross-Orchestration Decision Reproducibility*  
-**Intended journal:** Information and Software Technology (Elsevier)  
+**Intended journal:** 
 **Release:** v1.0 — summary-level research artifacts
 
 ## Scope and limitations
