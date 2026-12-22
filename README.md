@@ -1,7 +1,5 @@
 # Seven-Stage Serverless Security Framework for CI/CD Pipelines — Research Artifacts
 
-**Research article:** *A Seven-Stage Serverless Security Framework for CI/CD Pipelines: Multi-Level Evaluation and Cross-Orchestration Decision Reproducibility*  
-
 ## Scope and limitations
 This release provides [pipeline-level decisions](Table_S1.csv), manuscript-reported aggregate experimental tables, the six supplied manuscript figures, and a **new independent metrics-recalculation utility**. The aggregate CSV rows were transcribed from the author's uploaded manuscript, not exported from original AWS execution logs. Consequently, this is an **aggregate-results verification package, not a complete reproduction archive**.
 
